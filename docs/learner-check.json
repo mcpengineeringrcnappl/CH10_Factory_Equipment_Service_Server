@@ -1,0 +1,38 @@
+{
+  "chapter": 10,
+  "status": "passed",
+  "selected_paths": [
+    "/project/backend/tests"
+  ],
+  "scope": "Deterministic chapter contracts and negative cases; no model-quality or production claim",
+  "source_sha256": {
+    "backend/app/api.py": "7a83d130c6f551a2585a2ba8d86a9712ea3dc60b6640495a03de19db228ba01f",
+    "backend/app/domain.py": "f6ae9f08957b26bc81785aaaf1f4ff5ab02ee61c31e0196d0e7d283e31bc49b7",
+    "backend/app/equipment_mcp.py": "7b7e97260d178c94863087cc5d4c7ea5bfd0662b410fa114717a5a8a435cde5e",
+    "backend/app/maintenance_agent.py": "1ac69ff54de6c50071d241325799a9cd659b4736af2724d44b64a0d9cb7deee3",
+    "backend/app/mcp_adapter.py": "d4fcaf98c5873621ad2fb4aee56624b8153fa78924df047b4c1135c97b8bdb95",
+    "backend/app/models.py": "783b859c91015c4160f3da6b762bad0b6455fb2b8ea8bba8ec7886a2955e6899",
+    "backend/app/store.py": "59c9ce80ee52238d1a1c1dcc560797b0c718b9f7a00c93cf5d3fa3a70a4202e4",
+    "backend/prepare_test_database.py": "432fc303d23ea2bf7543b4c95b62b22f5372e4ec0ec3310c2977de4775357447",
+    "backend/tests/test_domain.py": "97ee81ba820b2e2c1ebd7e5bf74b7c82eacfe4946a3361447080e8ce970900ef",
+    "backend/tests/test_integration.py": "4a9ecbbd02095fceb433fef4de5575becf640e51f3b842cc69e076675250f9de"
+  },
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "asyncio_default_fixture_loop_scope=function",
+    "--junitxml=/tmp/learner-results.xml",
+    "/project/backend/tests"
+  ],
+  "exit_code": 0,
+  "tests": 18,
+  "skipped": 0,
+  "failures": [],
+  "next_step": "Explain the invariants and complete the independent exercise.",
+  "seconds": 22.696
+}
